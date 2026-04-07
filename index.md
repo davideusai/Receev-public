@@ -79,14 +79,14 @@ PDF → Extraction → Parsing → JSON → CSV → Analyses → Dashboard Web
 ---
 
 ## 🧩 Structure interne (vue d’ensemble)
-'''
+```
 Receev/
 ├── pyt/        # Backend Python (ETL + analyse)
 ├── net/        # API + Dashboard (.NET 9)
 ├── dat/        # Données (non versionnées)
 ├── doc/        # Documentation technique
 └── config/     # Configuration globale
-'''
+```
 
 ---
 
